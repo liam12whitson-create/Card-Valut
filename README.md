@@ -1,2 +1,2 @@
-# Card-Valut
-selling Pokémon cards and sealed product at the beast pries we will try to stay at the middle of the market
+# Card-Vault
+Welcome to Card Vault — your trusted place for Pokémon cards, collectibles, and great deals! We love helping collectors find cards they love. Whether you’re looking for rare singles, sealed products, or starting your own collection, we’re here to make buying Pokémon cards simple and exciting.                                                                                                                      Every card is handled with care, and we work hard to provide accurate descriptions, fair pricing, and excellent customer service. Thank you for supporting a growing collector-owned business!
